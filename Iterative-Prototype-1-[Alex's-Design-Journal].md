@@ -1,8 +1,8 @@
 **DESIGN QUESTION & MAIN IDEA**
 
-"* ?*"
+"*?*"
 
-To insert
+Following the feedback from the prior team prototypes, the definitive champion to be moves forward was the first prototype, the 3D orbital version of the classic snake game. Since working with the gravity feature came with its lot difficulty, this feature made the choices for new components narrower. In short, this iteration of the first take snake game was upgraded with a wider and more intricate world. The insertion of three new planets, each with its own uniqueness that can be accessed via teleporters. The enemies are also more numerous with some moving even and some decors designed with a trickier layout to add more depth and complexity to the game.
 
 \
 **SURVEY FOR PLAYTESTERS**
