@@ -7,7 +7,7 @@ Following the feedback from the prior team prototypes, the definitive champion t
 \
 **SURVEY FOR PLAYTESTERS**
 
-https://docs.google.com/forms/d/1xNjd8prqgII4hdeRmpNBXZUiDrz10lun-ifuIU2u66o/edit?usp=sharing
+https://docs.google.com/forms/d/e/1FAIpQLScr_EmCBiEbUDIHA5-9tyFU-2FzYmXJcOAw6R7ubZbvcjkCNw/viewform?usp=sf_link
 
 \
 **PLAYTEST RESULTS**
