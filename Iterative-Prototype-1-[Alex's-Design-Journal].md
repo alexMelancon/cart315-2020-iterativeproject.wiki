@@ -12,7 +12,7 @@ https://docs.google.com/forms/d/e/1FAIpQLScr_EmCBiEbUDIHA5-9tyFU-2FzYmXJcOAw6R7u
 \
 **PLAYTEST RESULTS**
 
-Link coming soon
+https://drive.google.com/open?id=1jI-7K0q2DtbH6gLa3e9pTcjSb6krqAbm
 
 \
 **TEAM DISCUSSION + REFLECTION**
