@@ -1,0 +1,24 @@
+## **Design Question:** "How does integrating more intricate elements into a newly widened world affect the experience of the traditional snake game this prototype is based on?"
+
+### Survey questions (Link from Alex's): 
+https://docs.google.com/forms/d/e/1FAIpQLScr_EmCBiEbUDIHA5-9tyFU-2FzYmXJcOAw6R7ubZbvcjkCNw/viewform?usp=sf_link
+
+### Playtest results (Link from Alex's): 
+https://drive.google.com/open?id=1jI-7K0q2DtbH6gLa3e9pTcjSb6krqAbm
+
+### Playtest summary:
+* How challenging did you find the game? --> Most playtesters decided that the game is fair and enjoyable in the long run. However, some did express having difficulties while navigating between portals, as they can sometimes throw them in difficult situations (running straight toward an obstacle or an enemy for example). The collider issue was also mentioned occasionally. 
+* Did you enjoy the teleporter feature? How did it influence the way you navigate the game? --> The playtesters enjoyed this feature plentily, especially when they can see other planets while running on one. The surprise when they discovered the portals is also positive. However, the same feedback occurred when the teleporter heads the snake straight toward another obstacle.
+* Do you think the environment played a big part in your experience? --> Most players enjoyed the visual aesthetics of the environment (the credits go to Alex). The globe platform is also a plus point for the experience.
+* Are you satisfied with the way the camera currently works? If not, what would you prefer? --> All players are satisfied with the way the camera works, although it can get difficult in navigating when the snake goes down. 
+* Did you experience any bugs that you haven't mentioned above? --> The player was able to pass through some of the obstacles. The bullets don't do anything to birds.
+* Would you like to have different types of "fruits" on each planet that gives the snake a particular effect? (higher speed, color change, stronger bullets, etc...) --> All players responded positively to this question. It would be an interesting aspect to consider if we further develop the game. One of the players suggests that we present the fruit as something more snake-themed (mice, rat, ...)
+
+--------------------------------------------------------------------------------------------------------------------
+### Design questions, playtesting, team discussion and troubleshooting notes:
+
+* How to build a portal between planets that has gravity control? --> The technical problem is quite bipolar in this case: If we put the portal the exact same place on every planet, the snake will have no issue going through, but we will instead have to move the obstacles around in order to accommodate the portal's behavior. As soon as we move one portal around, the snake will immediately crash (flying upward, all parts separated, biting its own tail, flying back to the previous planet, you name it...). Another tricky part (one that has been mentioned by the playtesters) is that the portal retains the snake's original direction, and sometimes that direction is straight toward another obstacle. This is a very tricky situation and sometimes infuriating (you die right upon coming to the new world!), but personally, I managed to navigate just fine after a couple of tries. I think it can be a trained skill, which justified my decision to leave the portal as it is. However, we will take the playtesters' feedback into account and consider tweaking the environment if we can further develop this prototype.
+* About the collision errors: The current version of Unity makes collision detection a tricky task (convex mesh collider is very not ideal), so we decided to just put as many blocks as we can to cover as much of the obstacles as possible. However, it is still ultimately not perfect.
+* About the different planets: We have different challenges for each planet in mind, and hope that it conveyed through the experience: The rock planet is supposed to have very tricky obstacles (for example, a fruit lying on a narrow pathway between two rocks); the ice planet has a lot of moving AIs instead of obstacles; the tree planet is filled with bushes to create a misleading effect but these bushes are actually not obstacles (although many players considered them a bug, so we will need to think about that); and the sand planet is your standard starting point.
+* About the bullets and the birds: It's possible that the bullets are currently too weak to push the birds away. Adding more force to the bullets or less weight to the birds would solve the problem.
+* Are there any potential variations to the game? --> The game itself is a variation, but it would be interesting to add "fruits" with different effects (as mentioned above). We were also considering a multiplayer mode that can be very challenging, as each snake acts as the other's moving enemy itself.
